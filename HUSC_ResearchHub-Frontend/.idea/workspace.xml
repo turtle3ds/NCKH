@@ -5,11 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3a1f7986-7e90-4171-9b01-457892b5aee9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/app/thongbao/[id]/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/next.config.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/thongbao/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/thongbao/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/ui/notification.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ui/notification.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/dto/UserProfileDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/dto/UserProfilePatchReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/entity/UserModel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/repository/AnnouncementRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/repository/UserRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/service/AnnouncementService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/service/AnnouncementServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/service/UserServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/announcement/config/CorsConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/config/CorsConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/announcement/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/announcement/controller/controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/controller/AnnouncementController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/announcement/dto/res.java" beforeDir="false" afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/dto/AnnouncementDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/announcement/entity/Model.java" beforeDir="false" afterPath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/sinhvien/entity/AnnouncementModel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/announcement/repository/repo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/announcement/service/service.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HUSC_ResearchHub-Backend/src/main/java/vn/edu/husc/researchhub/announcement/service/serviceImpl.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,7 +30,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
@@ -33,30 +46,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;turtle&quot;,
-    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
-    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Admin/Documents/nckh/HUSC_ResearchHub-Frontend/src/components/ui&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;npm.Next.js: server-side.executor&quot;: &quot;Run&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\Admin\\Documents\\nckh\\HUSC_ResearchHub-Frontend\\node_modules\\typescript\\lib&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "main",
+    "js.debugger.nextJs.config.created.client": "true",
+    "js.debugger.nextJs.config.created.server": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/Admin/Documents/chung/HUSC_ResearchHub-Frontend",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "npm.Next.js: server-side.executor": "Run",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "ts.external.directory.path": "C:\\Users\\Admin\\Documents\\chung\\HUSC_ResearchHub-Frontend\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Admin\Documents\nckh\HUSC_ResearchHub-Frontend\src\components\ui" />
@@ -66,6 +79,7 @@
       <recent name="C:\Users\Admin\Documents\nckh\HUSC_ResearchHub-Frontend\src\styles" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Admin\Documents\chung\HUSC_ResearchHub-Frontend\src\app" />
       <recent name="C:\Users\Admin\Documents\nckh\HUSC_ResearchHub-Frontend\public\images\Avatar" />
       <recent name="$PROJECT_DIR$/src" />
       <recent name="$PROJECT_DIR$/public" />
@@ -109,6 +123,7 @@
       <workItem from="1759410578882" duration="899000" />
       <workItem from="1759412160847" duration="8421000" />
       <workItem from="1759465304224" duration="4049000" />
+      <workItem from="1759490546529" duration="5823000" />
     </task>
     <servers />
   </component>

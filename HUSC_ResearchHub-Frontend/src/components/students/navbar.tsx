@@ -20,8 +20,8 @@ export default function Navbar() {
                 <ul className="flex items-center gap-4">
                     {[
                         ["/", "Trang chủ"],
-                        ["/danhsachdetai", "Danh sách đề tài"],
-                        ["/detaicuatoi", "Đề tài của tôi"],
+                        ["/listtopic", "Danh sách đề tài"],
+                        ["/mytopic", "Đề tài của tôi"],
                     ].map(([href, label]) => {
                         const isActive =
                             pathname === href ||

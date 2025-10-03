@@ -1,4 +1,4 @@
-package vn.edu.husc.researchhub.announcement.config;
+package vn.edu.husc.researchhub.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -14,11 +14,10 @@ public class SecurityConfig {
         http
                 .csrf(csrf -> csrf.disable()) // tắt CSRF cho API
                 .authorizeHttpRequests(auth -> auth
-                        // Cho phép GET tới announcements không cần login
-                        .requestMatchers(HttpMethod.GET, "/api/announcements/**").permitAll()
-                        // các request khác phải login
-                        .anyRequest().authenticated()
+                        .requestMatchers("/api/**").permitAll()
+                        .anyRequest().permitAll()
                 );
+
 
         return http.build();
     }

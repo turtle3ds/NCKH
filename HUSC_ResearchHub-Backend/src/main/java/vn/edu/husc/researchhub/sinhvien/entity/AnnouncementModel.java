@@ -1,11 +1,11 @@
-package vn.edu.husc.researchhub.announcement.entity;
+package vn.edu.husc.researchhub.sinhvien.entity;
 
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "announcement")
-public class Model {
+public class AnnouncementModel {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

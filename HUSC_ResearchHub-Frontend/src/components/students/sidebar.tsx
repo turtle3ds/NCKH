@@ -7,9 +7,9 @@ export function StudentSidebar() {
   const pathname = usePathname();
   const NAV = [
     { href: "/profile", label: "Thông tin cá nhân", icon: MessageSquare },
-    { href: "/detaicuatoi/formdangky", label: "Đăng ký đề tài", icon: MessageSquare },
+    { href: "/regisform", label: "Đăng ký đề tài", icon: MessageSquare },
     { href: "/messages", label: "Tin nhắn", icon: MessageSquare },
-    { href: "/thongbao", label: "Thông báo", icon: Bell  },
+    { href: "/announcements", label: "Thông báo", icon: Bell  },
   ];
 
   return (

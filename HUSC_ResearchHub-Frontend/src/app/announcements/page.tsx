@@ -58,7 +58,7 @@ export default function ThongBao() {
                         key={item.id}
                         title={
                             <Link
-                                href={`/thongbao/${item.id}`}
+                                href={`/announcements/${item.id}`}
                                 className="text-blue-600 hover:underline"
                             >
                                 {item.title}
