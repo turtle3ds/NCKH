@@ -1,0 +1,15 @@
+@import "./variables.css";
+@import "./tailwind.css";
+
+.body-color {
+  background: linear-gradient(120deg, #f0f4ff 0%, #e0e7ff 100%);
+}
+
+
+.navbar-color {
+  background: linear-gradient(90deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.footer-color {
+  background-color: #161D2E;
+}
